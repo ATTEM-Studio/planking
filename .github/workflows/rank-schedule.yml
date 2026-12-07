@@ -1,7 +1,6 @@
 name: enqueue rank collection
 on:
-  schedule:
-    - cron: '0 0,9 * * *'
+  # Automatic collection is paused. Keep manual dispatch available.
   workflow_dispatch:
 
 jobs:
